@@ -1,0 +1,1123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Akhil · Digital Marketer Portfolio</title>
+  <meta name="description" content="Digital marketing portfolio: SEO, social media marketing, Google Ads and WordPress development.">
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,500;14..32,600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/style.css">
+
+  <!-- Icons (Lucide, pinned version) -->
+  <script src="https://unpkg.com/lucide@0.469.0/dist/umd/lucide.min.js" defer></script>
+</head>
+<body>
+
+  <!-- ===== HEADER ===== -->
+  <!-- ========== PREMIUM HEADER (standalone component) ========== -->
+  <header class="premium-header" role="banner">
+    <div class="header-container">
+      <!-- Logo (left) -->
+      <div class="logo">
+        <a href="#" aria-label="Digital Marketing Agency Home">
+          <img 
+            src="https://placehold.co/180x48/800020/FFFFFF?text=AGENCY&font=montserrat" 
+            alt="Digital Agency Logo"
+            width="180"
+            height="48"
+            loading="eager"
+          >
+        </a>
+      </div>
+
+      <!-- Desktop navigation (center) -->
+      <nav class="desktop-nav" aria-label="Primary desktop navigation">
+        <ul class="nav-list" role="list">
+          <li><a href="#home" class="nav-link">Home</a></li>
+          <li><a href="#service" class="nav-link">Service</a></li>
+          <li><a href="#portfolio" class="nav-link">Portfolio</a></li>
+          <li><a href="#about" class="nav-link">About</a></li>
+          <li><a href="#contact" class="nav-link">Contact</a></li>
+        </ul>
+      </nav>
+
+      <!-- Social icons (right) + hamburger (mobile) -->
+      <div class="social-icons" aria-label="Social media links">
+        <a href="https://instagram.com/your-agency" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="Instagram">
+          <i data-lucide="instagram"></i>
+        </a>
+        <a href="https://linkedin.com/company/your-agency" target="_blank" rel="noopener noreferrer" class="header-social-link" aria-label="LinkedIn">
+          <i data-lucide="linkedin"></i>
+        </a>
+      </div>
+
+      <!-- Hamburger (visible only on mobile/tablet) -->
+      <button class="hamburger" id="hamburgerBtn" aria-label="Open menu" aria-expanded="false" aria-controls="mobileDrawer">
+        <i data-lucide="menu"></i>
+      </button>
+    </div>
+  </header>
+
+  <!-- ========== MOBILE OFF-CANVAS DRAWER (right side) ========== -->
+  <div class="drawer-overlay" id="drawerOverlay" aria-hidden="true"></div>
+
+  <aside class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Mobile navigation menu">
+    <div class="drawer-header">
+      <button class="close-drawer" id="closeDrawerBtn" aria-label="Close menu">
+        <i data-lucide="x"></i>
+      </button>
+    </div>
+
+    <nav class="drawer-nav" aria-label="Mobile navigation">
+      <ul role="list">
+        <li><a href="#home" class="drawer-link">Home</a></li>
+        <li><a href="#service" class="drawer-link">Service</a></li>
+        <li><a href="#portfolio" class="drawer-link">Portfolio</a></li>
+        <li><a href="#about" class="drawer-link">About</a></li>
+        <li><a href="#contact" class="drawer-link">Contact</a></li>
+      </ul>
+    </nav>
+
+    <div class="drawer-socials" aria-label="Social media links">
+      <a href="https://instagram.com/your-agency" target="_blank" rel="noopener noreferrer" class="drawer-social-link" aria-label="Instagram">
+        <i data-lucide="instagram"></i>
+      </a>
+      <a href="https://linkedin.com/company/your-agency" target="_blank" rel="noopener noreferrer" class="drawer-social-link" aria-label="LinkedIn">
+        <i data-lucide="linkedin"></i>
+      </a>
+    </div>
+  </aside>
+
+  <!-- ========== SCRIPTS (drawer logic & icon rendering) ========== -->
+  
+  <!-- Ensure Lucide icons render after any dynamic content (already fine) -->
+  
+
+  <!-- ===== HERO ===== -->
+  <!-- ========== PREMIUM HERO SECTION (standalone) ========== -->
+  <section id="home" class="premium-hero" aria-label="Digital marketing agency hero">
+    <!-- background layers -->
+    <div class="hero-bg" aria-hidden="true">
+      <div class="hero-grid"></div>
+      <div class="hero-shape shape-1"></div>
+      <div class="hero-shape shape-2"></div>
+      <div class="hero-shape shape-3"></div>
+    </div>
+
+    <div class="hero-content">
+      <!-- LEFT: Text content -->
+      <div class="hero-text">
+        <span class="hero-eyebrow fade-up">Creative Digital Growth Partner</span>
+
+        <h1 class="hero-headline fade-up delay-1">
+          Turning Bold Ideas Into <span class="hero-accent">Digital Growth.</span>
+        </h1>
+
+        <p class="hero-paragraph fade-up delay-2">
+          We help ambitious brands grow through strategic digital marketing, creative storytelling and performance-driven solutions that turn attention into meaningful business results.
+        </p>
+
+        <div class="hero-cta-group fade-up delay-3">
+          <!-- CTA 1: Explore Our Services -->
+          <a href="#service" class="btn btn-primary">
+            Explore Our Services
+            <i data-lucide="arrow-right" style="width:18px; height:18px; stroke-width:2.2;"></i>
+          </a>
+          <!-- CTA 2: Let's Talk -->
+          <a href="#contact" class="btn btn-secondary">
+            Let's Talk
+          </a>
+        </div>
+      </div>
+
+      <!-- RIGHT: abstract premium visual -->
+      <div class="hero-visual fade-up delay-4" aria-hidden="true">
+        <div class="visual-orb"></div>
+        <span class="visual-dot dot-1"></span>
+        <span class="visual-dot dot-2"></span>
+        <span class="visual-dot dot-3"></span>
+        <span class="visual-dot dot-4"></span>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== SCRIPTS ========== -->
+  
+
+  <!-- ===== SERVICE ===== -->
+  <!-- ========== SERVICES SECTION (standalone, no header/footer) ========== -->
+  <section id="service" class="services-section" aria-labelledby="services-heading">
+    <div class="services-container">
+      <!-- optional section heading -->
+      <div class="services-header">
+        <span class="services-eyebrow">What We Do</span>
+        <h2 id="services-heading" class="services-heading">Digital Services That Drive Results</h2>
+        <p class="services-sub">Strategic solutions built to grow your brand, capture attention and deliver measurable performance across every channel.</p>
+      </div>
+
+      <!-- card grid -->
+      <div class="services-grid">
+        <!-- Card 1: SEO -->
+        <article class="service-card">
+          <div class="card-image">
+            <img 
+              src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=640&h=400&fit=crop&auto=format&q=80" 
+              alt="SEO analytics dashboard with charts and growth metrics"
+              loading="lazy"
+              width="640"
+              height="400"
+            >
+          </div>
+          <div class="card-body">
+            <span class="card-accent" aria-hidden="true"></span>
+            <h3 class="card-title">Search Engine <span>Optimization</span></h3>
+            <p class="card-description">
+              Dominate search rankings with data-driven SEO strategies, technical optimization and high-authority content that brings qualified organic traffic to your site.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 2: SMM -->
+        <article class="service-card">
+          <div class="card-image">
+            <img 
+              src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=640&h=400&fit=crop&auto=format&q=80" 
+              alt="Social media marketing with mobile phone and engagement icons"
+              loading="lazy"
+              width="640"
+              height="400"
+            >
+          </div>
+          <div class="card-body">
+            <span class="card-accent" aria-hidden="true"></span>
+            <h3 class="card-title">Social Media <span>Marketing</span></h3>
+            <p class="card-description">
+              Build a loyal community and amplify your brand voice across Instagram, LinkedIn and beyond with scroll-stopping creative and data-backed campaigns.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 3: SEM -->
+        <article class="service-card">
+          <div class="card-image">
+            <img 
+              src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=640&h=400&fit=crop&auto=format&q=80" 
+              alt="SEM performance marketing with laptop and advertising metrics"
+              loading="lazy"
+              width="640"
+              height="400"
+            >
+          </div>
+          <div class="card-body">
+            <span class="card-accent" aria-hidden="true"></span>
+            <h3 class="card-title">Search Engine <span>Marketing</span></h3>
+            <p class="card-description">
+              Maximize ROI with precision-targeted paid campaigns across Google and Bing. We optimize every click to convert searchers into paying customers.
+            </p>
+          </div>
+        </article>
+
+        <!-- Card 4: WordPress -->
+        <article class="service-card">
+          <div class="card-image">
+            <img 
+              src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=640&h=400&fit=crop&auto=format&q=80" 
+              alt="WordPress website development on a laptop screen"
+              loading="lazy"
+              width="640"
+              height="400"
+            >
+          </div>
+          <div class="card-body">
+            <span class="card-accent" aria-hidden="true"></span>
+            <h3 class="card-title">WordPress <span>Development</span></h3>
+            <p class="card-description">
+              Custom, high-performance WordPress websites built for speed, security and seamless user experience — fully responsive and easy to manage.
+            </p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== PORTFOLIO ===== -->
+  <!-- ============================================================
+       PORTFOLIO / MY WORKS SECTION (standalone)
+       ============================================================ -->
+  <section id="portfolio" class="portfolio-section" aria-labelledby="portfolio-heading">
+    <div class="portfolio-container">
+
+      <!-- Section header -->
+      <div class="portfolio-header">
+        <span class="portfolio-label">Portfolio</span>
+        <h2 id="portfolio-heading" class="portfolio-heading">My Works</h2>
+        <p class="portfolio-sub">A showcase of my creativity, strategies, and digital marketing projects.</p>
+      </div>
+
+      <!-- Tabs -->
+      <div class="portfolio-tabs" role="tablist" aria-label="Project categories">
+        <button class="tab-btn active" role="tab" aria-selected="true" aria-controls="panel-seo" id="tab-seo" data-tab="seo">SEO</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-smm" id="tab-smm" data-tab="smm">SMM</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-sem" id="tab-sem" data-tab="sem">SEM</button>
+        <button class="tab-btn" role="tab" aria-selected="false" aria-controls="panel-poster" id="tab-poster" data-tab="poster">Poster Designs</button>
+      </div>
+
+      <!-- ===== PANEL 1: SEO ===== -->
+      <div class="tab-panel active" id="panel-seo" role="tabpanel" aria-labelledby="tab-seo">
+        <div class="portfolio-grid">
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=640&h=400&fit=crop&auto=format&q=80" alt="Website SEO optimization dashboard" width="640" height="400" loading="lazy">
+              <span class="project-category">SEO</span>
+              <span class="view-hint">View <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Website SEO Optimization</h3>
+              <p class="project-desc">Full-site SEO overhaul that boosted organic traffic by 280% and improved keyword rankings across 40+ target terms.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=640&h=400&fit=crop&auto=format&q=80" alt="Keyword research and analysis charts" width="640" height="400" loading="lazy">
+              <span class="project-category">SEO</span>
+              <span class="view-hint">View <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Keyword Research &amp; Analysis</h3>
+              <p class="project-desc">Data-driven keyword strategy uncovering high-intent search terms that drove qualified traffic and 3x conversion growth.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1531403009284-440f080d1e12?w=640&h=400&fit=crop&auto=format&q=80" alt="On-page SEO strategy with content planning" width="640" height="400" loading="lazy">
+              <span class="project-category">SEO</span>
+              <span class="view-hint">View <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">On-Page SEO Strategy</h3>
+              <p class="project-desc">Comprehensive on-page optimization including meta tags, internal linking, and content structure for 50+ pages.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1504868584819-f8e8b4b6d7e3?w=640&h=400&fit=crop&auto=format&q=80" alt="Technical SEO audit and website analysis" width="640" height="400" loading="lazy">
+              <span class="project-category">SEO</span>
+              <span class="view-hint">View <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Technical SEO &amp; Website Audit</h3>
+              <p class="project-desc">In-depth technical audit identifying crawl errors, speed bottlenecks, and indexing issues — resolved to improve site health.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- ===== PANEL 2: SMM ===== -->
+      <div class="tab-panel" id="panel-smm" role="tabpanel" aria-labelledby="tab-smm">
+        <div class="portfolio-grid">
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=640&h=400&fit=crop&auto=format&q=80" alt="Instagram growth strategy with mobile phone" width="640" height="400" loading="lazy">
+              <span class="project-category">SMM</span>
+              <span class="view-hint">View <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Instagram Growth Strategy</h3>
+              <p class="project-desc">Organic Instagram strategy that grew followers by 12K in 90 days with a 6.5% average engagement rate.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1611926653458-09294b3142bf?w=640&h=400&fit=crop&auto=format&q=80" alt="Social media management dashboard and scheduling" width="640" height="400" loading="lazy">
+              <span class="project-category">SMM</span>
+              <span class="view-hint">View <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Social Media Management</h3>
+              <p class="project-desc">End-to-end social media management across Instagram, LinkedIn, and Facebook for a B2B brand — 4x lead generation.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=640&h=400&fit=crop&auto=format&q=80" alt="Content marketing strategy planning session" width="640" height="400" loading="lazy">
+              <span class="project-category">SMM</span>
+              <span class="view-hint">View <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Content Marketing Strategy</h3>
+              <p class="project-desc">Multi-channel content roadmap combining blogs, reels, and carousels — driving 2.4M impressions in one quarter.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1563986768609-322da13575f3?w=640&h=400&fit=crop&auto=format&q=80" alt="Brand engagement campaign with social analytics" width="640" height="400" loading="lazy">
+              <span class="project-category">SMM</span>
+              <span class="view-hint">View <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Brand Engagement Campaign</h3>
+              <p class="project-desc">Interactive UGC campaign that increased brand mentions by 340% and boosted community engagement significantly.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- ===== PANEL 3: SEM ===== -->
+      <div class="tab-panel" id="panel-sem" role="tabpanel" aria-labelledby="tab-sem">
+        <div class="portfolio-grid">
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=640&h=400&fit=crop&auto=format&q=80" alt="Google search ads campaign management" width="640" height="400" loading="lazy">
+              <span class="project-category">SEM</span>
+              <span class="view-hint">View <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Google Search Ads Campaign</h3>
+              <p class="project-desc">High-converting search campaign that reduced CPA by 38% while scaling conversions across 12 key markets.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1557838923-2985c318be48?w=640&h=400&fit=crop&auto=format&q=80" alt="Google display advertising creative banners" width="640" height="400" loading="lazy">
+              <span class="project-category">SEM</span>
+              <span class="view-hint">View <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Google Display Advertising</h3>
+              <p class="project-desc">Remarketing display campaign with dynamic creative — achieving 4.2x ROAS and 1.8M impressions per month.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=640&h=400&fit=crop&auto=format&q=80" alt="PPC campaign optimization with analytics charts" width="640" height="400" loading="lazy">
+              <span class="project-category">SEM</span>
+              <span class="view-hint">View <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">PPC Campaign Optimization</h3>
+              <p class="project-desc">Bid strategy and ad copy optimization that improved click-through rate by 62% and lowered cost per click by 27%.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1551288049-bebda4e38f71?w=640&h=400&fit=crop&auto=format&q=80" alt="Conversion tracking and analysis dashboard" width="640" height="400" loading="lazy">
+              <span class="project-category">SEM</span>
+              <span class="view-hint">View <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Conversion Tracking &amp; Analysis</h3>
+              <p class="project-desc">Implemented full-funnel conversion tracking with GA4 and Tag Manager — enabling data-driven campaign decisions.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+      <!-- ===== PANEL 4: POSTER DESIGNS ===== -->
+      <div class="tab-panel" id="panel-poster" role="tabpanel" aria-labelledby="tab-poster">
+        <div class="portfolio-grid">
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1561070791-2526d30994b5?w=640&h=400&fit=crop&auto=format&q=80" alt="Promotional poster design with bold typography" width="640" height="400" loading="lazy">
+              <span class="project-category">Poster</span>
+              <span class="view-hint">View <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Promotional Poster Design</h3>
+              <p class="project-desc">Eye-catching promotional poster series for a product launch — designed for both print and digital distribution.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1618005182384-a83a8bd57fbe?w=640&h=400&fit=crop&auto=format&q=80" alt="Social media campaign creative design" width="640" height="400" loading="lazy">
+              <span class="project-category">Poster</span>
+              <span class="view-hint">View <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Social Media Campaign Creative</h3>
+              <p class="project-desc">Cohesive visual campaign for Instagram and Facebook — 10-piece creative set that drove 3x higher engagement.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1542744173-8e7e53415bb0?w=640&h=400&fit=crop&auto=format&q=80" alt="Product advertisement design with clean layout" width="640" height="400" loading="lazy">
+              <span class="project-category">Poster</span>
+              <span class="view-hint">View <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Product Advertisement Design</h3>
+              <p class="project-desc">Minimal, premium product ad creatives for a D2C brand — used across Meta and Google display networks.</p>
+            </div>
+          </article>
+
+          <article class="project-card">
+            <div class="project-image">
+              <img src="https://images.unsplash.com/photo-1634942537034-2531766767d1?w=640&h=400&fit=crop&auto=format&q=80" alt="Brand identity and creative design collection" width="640" height="400" loading="lazy">
+              <span class="project-category">Poster</span>
+              <span class="view-hint">View <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg></span>
+            </div>
+            <div class="project-body">
+              <h3 class="project-title">Brand Identity &amp; Creative Design</h3>
+              <p class="project-desc">Complete brand identity kit including logo usage, color palette, typography, and marketing collateral design.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SCRIPT — Tab switching logic
+       ============================================================ -->
+  
+
+  <!-- ===== TOOLS ===== -->
+  <!-- ============================================================
+       TOOLS I USE SECTION (standalone)
+       ============================================================ -->
+  <section id="tools" class="tools-section" aria-labelledby="tools-heading">
+    <div class="tools-container">
+
+      <!-- Section header -->
+      <div class="tools-header">
+        <span class="tools-label">My Toolkit</span>
+        <h2 id="tools-heading" class="tools-heading">Tools I Use</h2>
+        <p class="tools-sub">Powerful tools and technologies I use to create, optimize, analyze, and grow digital experiences.</p>
+      </div>
+
+      <!-- ===== GROUP 1: Core Marketing Tools ===== -->
+      <div class="tool-group">
+        <div class="tool-group-header">
+          <h3 class="tool-group-title">Core Marketing &amp; Analytics</h3>
+          <span class="tool-group-line" aria-hidden="true"></span>
+          <span class="tool-group-count">8 tools</span>
+        </div>
+        <div class="carousel-viewport" id="coreViewport">
+          <div class="tools-track" id="coreTrack"></div>
+        </div>
+      </div>
+
+      <!-- ===== GROUP 2: AI & Productivity Tools ===== -->
+      <div class="tool-group">
+        <div class="tool-group-header">
+          <h3 class="tool-group-title">AI &amp; Productivity</h3>
+          <span class="tool-group-line" aria-hidden="true"></span>
+          <span class="tool-group-count">8 tools</span>
+        </div>
+        <div class="carousel-viewport" id="aiViewport">
+          <div class="tools-track reverse" id="aiTrack"></div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SCRIPT — build cards for both carousels
+       ============================================================ -->
+  
+
+  <!-- ===== ABOUT ===== -->
+  <!-- ============================================================
+       ABOUT ME SECTION (standalone — no header, hero, or footer)
+       ============================================================ -->
+  <section id="about" class="about-section" aria-labelledby="about-heading">
+    <div class="about-container">
+
+      <!-- LEFT COLUMN: Content -->
+      <div class="about-content">
+        <span class="about-label">About Me</span>
+
+        <h2 id="about-heading" class="about-heading">
+          Get to <span class="accent">Know Me</span>
+        </h2>
+
+        <p class="about-intro">
+          I'm <strong>Akhil</strong>, a digital marketer who believes the best brands are built at the intersection of <strong>creativity</strong> and <strong>data</strong>.
+        </p>
+
+        <p class="about-text">
+          My passion lies in helping businesses grow through <span class="highlight">strategic digital marketing</span>, thoughtful <span class="highlight">online branding</span>, and creative campaigns that actually connect with people. I love turning complex ideas into clear, engaging digital experiences.
+        </p>
+
+        <p class="about-text">
+          Whether it's optimizing for search, crafting social content, or building high-converting ad funnels, I approach every project with curiosity, precision, and a genuine commitment to results.
+        </p>
+
+        <!-- Skills -->
+        <div class="about-skills">
+          <div class="skills-label">Core Skills</div>
+          <ul class="skills-list" role="list">
+            <li class="skill-tag">
+              <svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>
+              Digital Marketing
+            </li>
+            <li class="skill-tag">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+              Search Engine Optimization (SEO)
+            </li>
+            <li class="skill-tag">
+              <svg viewBox="0 0 24 24"><path d="M18 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M6 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M18 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><line x1="8.6" y1="13.5" x2="15.4" y2="10.5"/><line x1="8.6" y1="10.5" x2="15.4" y2="13.5"/></svg>
+              Social Media Marketing
+            </li>
+            <li class="skill-tag">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+              Google Ads
+            </li>
+            <li class="skill-tag">
+              <svg viewBox="0 0 24 24"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+              Content Strategy
+            </li>
+            <li class="skill-tag">
+              <svg viewBox="0 0 24 24"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              Website Optimization
+            </li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- RIGHT COLUMN: AI-generated professional visual -->
+      <div class="about-visual">
+        <img
+          src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=900&h=1125&fit=crop&auto=format&q=90"
+          alt="Professional digital marketer working in a creative digital environment"
+          width="900"
+          height="1125"
+          loading="lazy"
+        >
+        <div class="visual-badge">
+          <span class="visual-badge-dot" aria-hidden="true"></span>
+          Available for projects
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ===== TESTIMONIALS ===== -->
+  <section id="testimonials" class="testimonials-section" aria-labelledby="testimonials-heading">
+    <div class="testimonials-container">
+      <div class="testimonials-header">
+        <span class="testimonials-label">Testimonials</span>
+        <h2 id="testimonials-heading" class="testimonials-heading">What Our Customers Say</h2>
+        <p class="testimonials-sub">Real experiences, honest feedback, and meaningful results from people I've worked with.</p>
+      </div>
+
+      <div class="carousel-wrapper" id="carouselWrapper">
+        <div class="testimonial-track" id="carouselTrack"></div>
+        <button class="carousel-arrow arrow-prev" id="prevBtn" aria-label="Previous testimonials">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button class="carousel-arrow arrow-next" id="nextBtn" aria-label="Next testimonials">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+        <div class="carousel-dots" id="carouselDots" role="tablist" aria-label="Testimonial slides"></div>
+      </div>
+    </div>
+  </section>
+
+  
+
+  <!-- ===== ACHIEVEMENTS ===== -->
+  <!-- ============================================================
+       ACHIEVEMENTS & CERTIFICATIONS SECTION (standalone)
+       ============================================================ -->
+  <section id="achievements" class="achievements-section" aria-labelledby="achievements-heading">
+    <div class="achievements-container">
+
+      <!-- Section header -->
+      <div class="achievements-header">
+        <span class="achievements-label">Achievements</span>
+        <h2 id="achievements-heading" class="achievements-heading">Certifications &amp; Achievements</h2>
+        <p class="achievements-sub">A collection of certifications, awards and milestones that reflect my commitment to digital marketing excellence.</p>
+      </div>
+
+      <!-- Cards grid: 3 per row on desktop -->
+      <div class="achievements-grid">
+
+        <!-- Card 1 -->
+        <article class="achievement-card">
+          <div class="achievement-image">
+            <img src="https://images.unsplash.com/photo-1589330694653-ded6df03f754?w=640&h=480&fit=crop&auto=format&q=80" alt="Google Analytics Certification" width="640" height="480" loading="lazy">
+            <span class="achievement-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 15l-3 3-2-2 3-3"/><path d="M15 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M2 12h4"/><path d="M18 12h4"/></svg>
+            </span>
+          </div>
+          <div class="achievement-body">
+            <span class="achievement-accent" aria-hidden="true"></span>
+            <h3 class="achievement-title">Google Analytics Certification</h3>
+            <p class="achievement-desc">Certified in Google Analytics 4, demonstrating expertise in tracking, reporting and analyzing website performance data.</p>
+          </div>
+        </article>
+
+        <!-- Card 2 -->
+        <article class="achievement-card">
+          <div class="achievement-image">
+            <img src="https://images.unsplash.com/photo-1552664730-d307ca884978?w=640&h=480&fit=crop&auto=format&q=80" alt="Google Ads Search Certification" width="640" height="480" loading="lazy">
+            <span class="achievement-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+            </span>
+          </div>
+          <div class="achievement-body">
+            <span class="achievement-accent" aria-hidden="true"></span>
+            <h3 class="achievement-title">Google Ads Search Certification</h3>
+            <p class="achievement-desc">Professional certification in Google Ads search campaigns, covering keyword strategy, bidding and ad optimization.</p>
+          </div>
+        </article>
+
+        <!-- Card 3 -->
+        <article class="achievement-card">
+          <div class="achievement-image">
+            <img src="https://images.unsplash.com/photo-1460925895917-afdab827c52f?w=640&h=480&fit=crop&auto=format&q=80" alt="HubSpot Inbound Marketing Certification" width="640" height="480" loading="lazy">
+            <span class="achievement-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M3 3v18h18"/><path d="M7 14l4-4 3 3 5-6"/></svg>
+            </span>
+          </div>
+          <div class="achievement-body">
+            <span class="achievement-accent" aria-hidden="true"></span>
+            <h3 class="achievement-title">HubSpot Inbound Marketing</h3>
+            <p class="achievement-desc">Certified in inbound marketing methodology — content strategy, lead nurturing and conversion-focused campaigns.</p>
+          </div>
+        </article>
+
+        <!-- Card 4 -->
+        <article class="achievement-card">
+          <div class="achievement-image">
+            <img src="https://images.unsplash.com/photo-1611162617213-7d7a39e9b1d7?w=640&h=480&fit=crop&auto=format&q=80" alt="Meta Social Media Marketing Professional Certificate" width="640" height="480" loading="lazy">
+            <span class="achievement-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M18 8a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M6 15a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><path d="M18 22a3 3 0 1 0 0-6 3 3 0 0 0 0 6z"/><line x1="8.6" y1="13.5" x2="15.4" y2="10.5"/><line x1="8.6" y1="10.5" x2="15.4" y2="13.5"/></svg>
+            </span>
+          </div>
+          <div class="achievement-body">
+            <span class="achievement-accent" aria-hidden="true"></span>
+            <h3 class="achievement-title">Meta Social Media Marketing</h3>
+            <p class="achievement-desc">Professional certificate in social media marketing across Facebook and Instagram, including ads manager and analytics.</p>
+          </div>
+        </article>
+
+        <!-- Card 5 -->
+        <article class="achievement-card">
+          <div class="achievement-image">
+            <img src="https://images.unsplash.com/photo-1573164713988-8665fc963095?w=640&h=480&fit=crop&auto=format&q=80" alt="SEMrush SEO Toolkit Certification" width="640" height="480" loading="lazy">
+            <span class="achievement-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><circle cx="11" cy="11" r="7"/><line x1="16.5" y1="16.5" x2="21" y2="21"/></svg>
+            </span>
+          </div>
+          <div class="achievement-body">
+            <span class="achievement-accent" aria-hidden="true"></span>
+            <h3 class="achievement-title">SEMrush SEO Toolkit</h3>
+            <p class="achievement-desc">Certified in the SEMrush SEO toolkit — keyword research, competitor analysis, site audits and rank tracking.</p>
+          </div>
+        </article>
+
+        <!-- Card 6 -->
+        <article class="achievement-card">
+          <div class="achievement-image">
+            <img src="https://images.unsplash.com/photo-1557838923-2985c318be48?w=640&h=480&fit=crop&auto=format&q=80" alt="Digital Marketing Institute Award" width="640" height="480" loading="lazy">
+            <span class="achievement-badge" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><path d="M12 2l3.09 6.26L22 9.27l-5 4.87 1.18 6.88L12 17.77l-6.18 3.25L7 14.14 2 9.27l6.91-1.01L12 2z"/></svg>
+            </span>
+          </div>
+          <div class="achievement-body">
+            <span class="achievement-accent" aria-hidden="true"></span>
+            <h3 class="achievement-title">Digital Marketing Institute Award</h3>
+            <p class="achievement-desc">Recognized for outstanding performance in digital marketing strategy, campaign execution and measurable business impact.</p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ===== FAQ ===== -->
+  <!-- ============================================================
+       FAQ SECTION (standalone)
+       ============================================================ -->
+  <section id="faq" class="faq-section" aria-labelledby="faq-heading">
+    <div class="faq-container">
+
+      <!-- Section header -->
+      <div class="faq-header">
+        <span class="faq-label">FAQ</span>
+        <h2 id="faq-heading" class="faq-heading">Frequently Asked Questions</h2>
+        <p class="faq-sub">Have questions about my digital marketing services? Find the answers below.</p>
+      </div>
+
+      <!-- Accordion list -->
+      <div class="faq-list" id="faqList">
+
+        <!-- Item 1 (open by default) -->
+        <div class="faq-item active">
+          <button class="faq-question" aria-expanded="true" aria-controls="faq-answer-1" id="faq-question-1">
+            <span>What digital marketing services do you offer?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-answer-1" role="region" aria-labelledby="faq-question-1">
+            <div class="faq-answer-inner">
+              <div class="faq-answer-content">
+                I offer SEO, social media marketing, Google Ads, content strategy, website optimization, and creative poster design to help businesses improve their online presence.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 2 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-2" id="faq-question-2">
+            <span>How can SEO help my business grow?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-answer-2" role="region" aria-labelledby="faq-question-2">
+            <div class="faq-answer-inner">
+              <div class="faq-answer-content">
+                SEO helps improve your website's visibility on search engines, attract relevant organic traffic, increase brand awareness, and generate potential leads.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 3 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-3" id="faq-question-3">
+            <span>Do you manage social media accounts?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-answer-3" role="region" aria-labelledby="faq-question-3">
+            <div class="faq-answer-inner">
+              <div class="faq-answer-content">
+                Yes, I help businesses with social media strategy, content planning, creative designs, audience engagement, and performance monitoring.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 4 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-4" id="faq-question-4">
+            <span>Do you provide Google Ads services?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-answer-4" role="region" aria-labelledby="faq-question-4">
+            <div class="faq-answer-inner">
+              <div class="faq-answer-content">
+                Yes, I work with Google Ads campaigns, including keyword research, campaign setup, ad optimization, audience targeting, and performance analysis.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 5 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-5" id="faq-question-5">
+            <span>How long does it take to see digital marketing results?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-answer-5" role="region" aria-labelledby="faq-question-5">
+            <div class="faq-answer-inner">
+              <div class="faq-answer-content">
+                Results depend on the marketing strategy. SEO generally takes several months to show significant improvements, while paid advertising can generate visibility and traffic much faster.
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Item 6 -->
+        <div class="faq-item">
+          <button class="faq-question" aria-expanded="false" aria-controls="faq-answer-6" id="faq-question-6">
+            <span>How can I get started working with you?</span>
+            <span class="faq-icon" aria-hidden="true">
+              <svg viewBox="0 0 24 24"><line x1="12" y1="5" x2="12" y2="19"/><line x1="5" y1="12" x2="19" y2="12"/></svg>
+            </span>
+          </button>
+          <div class="faq-answer" id="faq-answer-6" role="region" aria-labelledby="faq-question-6">
+            <div class="faq-answer-inner">
+              <div class="faq-answer-content">
+                You can contact me through the contact section of my portfolio or social media. We can discuss your business goals, requirements, and suitable marketing strategies.
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SCRIPT — accordion logic (only one open at a time)
+       ============================================================ -->
+  
+
+  <!-- ===== CONTACT ===== -->
+  <!-- ============================================================
+       CONTACT SECTION (standalone)
+       ============================================================ -->
+  <section id="contact" class="contact-section" aria-labelledby="contact-heading">
+    <div class="contact-container">
+
+      <!-- Section header -->
+      <div class="contact-header">
+        <span class="contact-label">Get In Touch</span>
+        <h2 id="contact-heading" class="contact-heading">Let's Work Together</h2>
+        <p class="contact-sub">Have a project in mind? Let's connect and turn your ideas into reality.</p>
+      </div>
+
+      <!-- Contact card -->
+      <div class="contact-card">
+
+        <!-- ===== LEFT: Contact Information ===== -->
+        <div class="contact-info">
+          <div class="contact-info-header">
+            <h3 class="contact-info-title">Contact Information</h3>
+            <p class="contact-info-desc">
+              Feel free to reach out for collaborations, digital marketing projects, or any business enquiries.
+            </p>
+          </div>
+
+          <div class="contact-details">
+            <!-- Phone -->
+            <a href="tel:8089373128" class="contact-item" id="phoneLink">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+              </span>
+              <span class="contact-item-text">
+                <span class="contact-item-label">Phone</span>
+                <span class="contact-item-value">8089373128</span>
+              </span>
+            </a>
+
+            <!-- Email -->
+            <a href="mailto:akhilpk027@gmail.com" class="contact-item" id="emailLink">
+              <span class="contact-icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+              </span>
+              <span class="contact-item-text">
+                <span class="contact-item-label">Email</span>
+                <span class="contact-item-value">akhilpk027@gmail.com</span>
+              </span>
+            </a>
+          </div>
+
+          <!-- Social links — 4 premium circular icons -->
+          <div class="contact-socials" aria-label="Social media profiles">
+            <!-- Instagram -->
+            <a href="https://instagram.com/yourhandle" class="contact-social-link instagram" id="instagramLink" aria-label="Instagram profile" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+
+            <!-- LinkedIn -->
+            <a href="https://linkedin.com/in/yourhandle" class="contact-social-link linkedin" id="linkedinLink" aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+
+            <!-- Facebook -->
+            <a href="https://facebook.com/yourhandle" class="contact-social-link facebook" id="facebookLink" aria-label="Facebook profile" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+
+            <!-- X (formerly Twitter) -->
+            <a href="https://x.com/yourhandle" class="contact-social-link x-twitter" id="xLink" aria-label="X profile" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <!-- ===== RIGHT: Contact Form ===== -->
+        <div class="contact-form-wrap">
+          <h3 class="form-title">Send a Message</h3>
+          <p class="form-subtitle">Fill out the form below and I'll get back to you as soon as possible.</p>
+
+          <form class="contact-form" id="contactForm" novalidate>
+            <!-- Full Name -->
+            <div class="form-group">
+              <label class="form-label" for="fullName">Full Name <span class="required">*</span></label>
+              <input class="form-input" type="text" id="fullName" name="fullName" placeholder="Enter your full name" required autocomplete="name">
+              <span class="error-message" id="fullNameError" aria-live="polite"></span>
+            </div>
+
+            <!-- Phone Number -->
+            <div class="form-group">
+              <label class="form-label" for="phoneNumber">Phone Number <span class="required">*</span></label>
+              <input class="form-input" type="tel" id="phoneNumber" name="phoneNumber" placeholder="Enter your phone number" required autocomplete="tel">
+              <span class="error-message" id="phoneNumberError" aria-live="polite"></span>
+            </div>
+
+            <!-- Email Address -->
+            <div class="form-group">
+              <label class="form-label" for="emailAddress">Email Address <span class="required">*</span></label>
+              <input class="form-input" type="email" id="emailAddress" name="emailAddress" placeholder="Enter your email address" required autocomplete="email">
+              <span class="error-message" id="emailAddressError" aria-live="polite"></span>
+            </div>
+
+            <!-- Submit -->
+            <button type="submit" class="submit-btn">
+              Send Message
+              <svg viewBox="0 0 24 24"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+            </button>
+          </form>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================================
+       SCRIPT — configuration, validation, WhatsApp integration
+       ============================================================ -->
+  
+
+  <!-- ===== FOOTER ===== -->
+  <!-- ============================================================
+       PREMIUM FOOTER (standalone)
+       ============================================================ -->
+  <footer class="premium-footer" role="contentinfo">
+    <div class="footer-container">
+
+      <!-- Main three-column grid -->
+      <div class="footer-grid">
+
+        <!-- ===== COLUMN 1: BRAND ===== -->
+        <div class="footer-brand">
+          <a href="#home" class="brand-logo" aria-label="Akhil PK — Home">
+            <span class="brand-logo-mark" aria-hidden="true">AK</span>
+            <span class="brand-logo-text">AKHIL PK</span>
+          </a>
+          <div class="brand-designation">Digital Marketer</div>
+          <p class="brand-desc">
+            Helping businesses grow online through creative digital marketing strategies, SEO, social media, and performance-driven campaigns.
+          </p>
+        </div>
+
+        <!-- ===== COLUMN 2: QUICK LINKS ===== -->
+        <div class="footer-links">
+          <h3 class="footer-col-title">Quick Links</h3>
+          <ul class="quick-links" role="list">
+            <li>
+              <a href="#home" class="quick-link">
+                <svg class="quick-link-arrow" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                Home
+              </a>
+            </li>
+            <li>
+              <a href="#about" class="quick-link">
+                <svg class="quick-link-arrow" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                About
+              </a>
+            </li>
+            <li>
+              <a href="#portfolio" class="quick-link">
+                <svg class="quick-link-arrow" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                My Works
+              </a>
+            </li>
+            <li>
+              <a href="#tools" class="quick-link">
+                <svg class="quick-link-arrow" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                Tools I Use
+              </a>
+            </li>
+            <li>
+              <a href="#faq" class="quick-link">
+                <svg class="quick-link-arrow" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                FAQ
+              </a>
+            </li>
+            <li>
+              <a href="#contact" class="quick-link">
+                <svg class="quick-link-arrow" viewBox="0 0 24 24" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+                Contact
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <!-- ===== COLUMN 3: GET IN TOUCH ===== -->
+        <div class="footer-contact">
+          <h3 class="footer-col-title">Get In Touch</h3>
+          <ul class="contact-list" role="list">
+            <li>
+              <a href="tel:8089373128" class="contact-link">
+                <svg class="contact-link-icon" viewBox="0 0 24 24" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.127.96.361 1.903.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.907.339 1.85.573 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                8089373128
+              </a>
+            </li>
+            <li>
+              <a href="mailto:akhilpk027@gmail.com" class="contact-link">
+                <svg class="contact-link-icon" viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="4" width="20" height="16" rx="2"/><polyline points="22,6 12,13 2,6"/></svg>
+                akhilpk027@gmail.com
+              </a>
+            </li>
+          </ul>
+
+          <!-- Social icons -->
+          <div class="footer-socials" aria-label="Social media profiles">
+            <a href="https://instagram.com/yourhandle" class="footer-social instagram" id="footerInstagram" aria-label="Instagram profile" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="https://linkedin.com/in/yourhandle" class="footer-social linkedin" id="footerLinkedin" aria-label="LinkedIn profile" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
+            </a>
+            <a href="https://facebook.com/yourhandle" class="footer-social facebook" id="footerFacebook" aria-label="Facebook profile" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+            </a>
+            <a href="https://x.com/yourhandle" class="footer-social x-twitter" id="footerX" aria-label="X profile" target="_blank" rel="noopener noreferrer">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 4l11.733 16h4.267l-11.733 -16z"/><path d="M4 20l6.768 -6.768m2.46 -2.46l6.772 -6.772"/></svg>
+            </a>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- ===== BOTTOM BAR ===== -->
+      <div class="footer-bottom">
+        <div class="footer-copyright">
+          © 2026 AKHIL PK. All Rights Reserved.
+        </div>
+        <div class="footer-credit">
+          Designed &amp; Developed with <span class="heart" aria-label="love">❤️</span> by AKHIL PK
+        </div>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Back to Top button (fixed) -->
+  <button class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><polyline points="18 15 12 9 6 15"/></svg>
+  </button>
+
+  <!-- ============================================================
+       SCRIPT — config, smooth scroll, back-to-top
+       ============================================================ -->
+  
+
+  <!-- Scripts -->
+  <script src="js/main.js" defer></script>
+</body>
+</html>
